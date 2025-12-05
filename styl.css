@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+input, button {
+    margin: 5px;
+    padding: 7px 12px;
+}
+
+#shoppingList li {
+    list-style: none;
+    background: #f2f2f2;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+.colored {
+    background: #d0ffd0 !important;
+}
+
+#box {
+    width: 100px;
+    height: 100px;
+    background: tomato;
+    position: relative;
+    margin-top: 20px;
+}

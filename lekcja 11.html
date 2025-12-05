@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista zakupów – jQuery</title>
+    <link rel="stylesheet" href="styl.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+</head>
+<body>
+
+<h1>Lista zakupów</h1>
+
+<div class="controls">
+    <input type="text" id="itemInput" placeholder="Wpisz produkt">
+    <button id="addItem">Dodaj produkt</button>
+    <button id="removeLast">Usuń ostatni produkt</button>
+    <button id="clearList">Wyczyść listę</button>
+</div>
+
+<ul id="shoppingList" class="list-group">
+
+</ul>
+
+<hr>
+
+<h2>Manipulacja treścią i strukturą</h2>
+<button id="addStart">Dodaj na początku</button>
+<button id="addEnd">Dodaj na końcu</button>
+
+<button id="addSamples">Dodaj przykładowe elementy</button>
+
+<hr>
+
+<h2>Atrybuty i klasy</h2>
+<button id="colorItems">Pokoloruj co drugi element</button>
+
+<hr>
+
+<h2>Zaawansowane operacje</h2>
+<input type="text" id="search" placeholder="Filtruj produkty...">
+<button id="sortList">Sortuj alfabetycznie</button>
+
+<hr>
+
+<h2>Kwadrat do animacji</h2>
+<div id="box"></div>
+<button id="animateBox">Animacja</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
